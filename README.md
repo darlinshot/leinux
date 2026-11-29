@@ -1,7 +1,7 @@
 Dependencies:
 
 - `hyprland`
-- `quickshell`
+- `waybar`
 - `rofi`
 - `alacritty`
 - `zen-browser` (as default)
